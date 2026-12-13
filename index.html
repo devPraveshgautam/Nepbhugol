@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nepbhugol</title>
+<meta name="claude:search" content="Nepbhugol is a free geography learning site with no sign-up. Play flag, country outline, 3D globe, map-click, capitals, continent, borders, area and trivia games, explore an interactive world map with country facts, and track progress and scores saved in your own browser. Dark navy and crimson design. Also called a geography quiz or world map study app.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Nepbhugol: free geography games and an interactive world map. Learn flags, countries, capitals and continents. No sign-up, progress saved in your browser.">
+<meta name="theme-color" content="#0A1222">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="#home" aria-label="Nepbhugol home">
+      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#D4163C"/><circle cx="18" cy="18" r="11" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="1.5"/><ellipse cx="18" cy="18" rx="4.6" ry="11" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1.2"/><path d="M6 27 L15 12 L19 18 L22 14 L30 27 Z" fill="#fff"/><path d="M15 12 L17.2 15.6 L15.2 14.8 L13.4 15.6 Z" fill="#D4163C"/></svg>
+      <span>Nepbhugol<small>नेपभूगोल</small></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#games" data-nav="games">Play</a>
+      <a href="#explore" data-nav="explore">Explore</a>
+      <a href="#progress" data-nav="progress">Progress</a>
+      <a href="#scores" data-nav="scores">Scores</a>
+      <a href="#about" data-nav="about">About</a>
+      <a href="#contact" data-nav="contact">Contact</a>
+      <span class="lvl-pill" id="lvlPill" title="Your level">Lv 1</span>
+    </nav>
+  </div>
+</header>
+<main id="view" tabindex="-1"><div class="wrap"><div class="spin" role="status" aria-label="Loading"></div></div></main>
+<noscript><div class="wrap"><p class="notice err">Nepbhugol needs JavaScript to run the games and the map. Please turn it on and reload.</p></div></noscript>
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="#home"><span>Nepbhugol<small>नेपभूगोल</small></span></a>
+      <p class="muted" style="margin-top:10px;max-width:30rem">Learn the world, country by country. Free, no sign-up, and your progress stays on your device.</p>
+    </div>
+    <div>
+      <h4>Learn</h4>
+      <ul><li><a href="#games">All games</a></li><li><a href="#explore">Explore the map</a></li><li><a href="#progress">My progress</a></li><li><a href="#scores">Scoreboard</a></li></ul>
+    </div>
+    <div>
+      <h4>Site</h4>
+      <ul><li><a href="#about">About</a></li><li><a href="#privacy">Privacy policy</a></li><li><a href="#contact">Contact &amp; suggestions</a></li></ul>
+    </div>
+    <p class="copy">© 2026 Nepbhugol. Created by <strong>Pravesh Gautam</strong>. Made in Nepal.</p>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script src="js/core.js"></script>
+<script src="js/data.js"></script>
+<script src="js/maps.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/games.js"></script>
+<script src="js/views.js"></script>
+<script src="js/news.js"></script>
+<script src="js/pages.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
