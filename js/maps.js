@@ -1,3 +1,4 @@
+/* © 2026 Pravesh Gautam. All rights reserved. See LICENSE. */
 /* Nepbhugol maps: flat zoomable world map (d3) and 3D globe (globe.gl) */
 (function (NB) {
   'use strict';

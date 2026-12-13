@@ -1,3 +1,4 @@
+/* © 2026 Pravesh Gautam. All rights reserved. See LICENSE. */
 /* Nepbhugol bootstrap */
 (function (NB) {
   'use strict';
@@ -6,4 +7,5 @@
   nav.addEventListener('click', e => { if (e.target.closest('a')) { nav.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); } });
   NB.updatePill();
   NB.render();
+  NB.initAds();
 })(window.NB);

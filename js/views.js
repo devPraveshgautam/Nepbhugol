@@ -1,3 +1,4 @@
+/* © 2026 Pravesh Gautam. All rights reserved. See LICENSE. */
 /* Nepbhugol views: home, games hub, explore, progress, scoreboard */
 (function (NB) {
   'use strict';

@@ -1,3 +1,4 @@
+/* © 2026 Pravesh Gautam. All rights reserved. See LICENSE. */
 /* Nepbhugol pages: about, privacy, contact (with bot-filtered suggestion form) */
 (function (NB) {
   'use strict';
@@ -22,7 +23,7 @@
       <h2>Maps, names and borders</h2>
       <p>The site lists 197 places: the 193 United Nations member states plus the Holy See, Palestine, Kosovo and Taiwan. Continents follow common usage, and countries that span two continents accept either answer. Borders on maps are simplified and do not express any view on disputed territory.</p>
       <h2>Credits and sources</h2>
-      <ul><li>Creator and developer: <b>Pravesh Gautam</b>.</li>
+      <ul><li>Creator and developer: <b>Pravesh Gautam</b>. The code, design and original content are copyright © 2026 Pravesh Gautam, all rights reserved.</li>
       <li>Country facts: the world-countries dataset (Open Database License).</li>
       <li>Map shapes: Natural Earth (public domain), via world-atlas.</li>
       <li>Flags: flag-icons (MIT license).</li>
@@ -36,20 +37,27 @@
 
   R.privacy = function (host) {
     NB.setTitle('Privacy policy');
+    const ads = !!(NB.adsActive && NB.adsActive()), own = !ads || NB.CONFIG.ads.ownBanner;
     host.innerHTML = `<div class="wrap sect"><div class="prose">
       <span class="eyebrow">Privacy policy</span><h1 style="margin:8px 0 6px">Your privacy</h1><p class="muted">Effective 10 December 2026</p>
-      <p>Nepbhugol is built to need as little personal information as possible. You do not create an account, and we do not run advertising or analytics scripts.</p>
+      <p>Nepbhugol is built to need as little personal information as possible. You do not create an account, and we do not run analytics scripts. ${ads ? 'The site shows advertising, explained under Advertising below.' : 'We do not show advertising.'}</p>
       <h2>What is saved on your device</h2>
       <p>To remember your progress, the site stores data in your browser's local storage: scores, levels, streaks, badges, which countries you have practised, your game settings, an optional nickname for the scoreboard and the latest news headlines (so they load once instead of on every visit). This data never leaves your device. It is removed when you use "Erase all progress" on the <a href="#progress">Progress page</a> or clear this site's data in your browser. The site also keeps a temporary session value that stops live trivia questions from repeating, and it is cleared when you close the tab.</p>
       <h2>What we do not collect</h2>
-      <p>We do not ask for your name, email, location or age to play. We do not set our own cookies and we do not track you across other sites.</p>
+      <p>We do not ask for your name, email, location or age to play. ${ads ? 'We do not set our own tracking cookies. Our advertising partner may set cookies, as explained under Advertising.' : 'We do not set our own cookies and we do not track you across other sites.'}</p>
       <h2>Services the site talks to</h2>
       <ul><li><b>Google Fonts</b> delivers the typeface. Google receives your IP address when the font loads.</li>
       <li><b>jsDelivr</b> delivers open-source code libraries for the map and globe.</li>
       <li><b>Open Trivia DB</b> supplies live trivia questions. Your browser asks for questions and receives them. No personal information is sent.</li>
       <li><b>GDELT, USGS and NASA EONET</b> supply the daily geography headlines on the home page. Your browser asks for them about every six hours and keeps a copy on your device. No personal information is sent. Headline links open the publishers' own sites, which have their own privacy policies.</li>
+      ${ads ? '<li><b>Google AdSense</b> shows ads. Google receives your IP address and the cookie information described under Advertising.</li>' : ''}
       <li><b>FormSubmit</b> delivers messages sent through the contact form to our inbox.</li>
       <li>The company that hosts this site may keep standard server logs, such as IP addresses and page requests, for security and operation.</li></ul>
+      ${ads ? `<h2>Advertising</h2>
+      <p>Nepbhugol shows ads from Google AdSense. Google and its partners may use cookies or similar technologies to show and measure ads and, if you agree, to personalise them based on your visits to this and other sites. ${own ? 'Ads are loaded only after you accept in the cookie notice, and you can change your choice at any time with the "Cookie choices" link in the footer.' : 'Where the law requires it, you are asked for your choice in a notice before ads are loaded.'}</p>
+      <ul><li>How Google uses information from sites that use its services: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">policies.google.com/technologies/partner-sites</a></li>
+      <li>Manage personalised ads: <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer">adssettings.google.com</a></li>
+      <li>Opt out of many ad networks: <a href="https://optout.aboutads.info" target="_blank" rel="noopener noreferrer">optout.aboutads.info</a> (US) or <a href="https://www.youronlinechoices.com" target="_blank" rel="noopener noreferrer">youronlinechoices.com</a> (Europe)</li></ul>` : ''}
       <h2>Contact form and suggestions</h2>
       <p>If you send a message, the text you write and the optional name and email you add are emailed to the site owner so we can read it and, if you gave an email address, reply. Please do not include sensitive personal information. We use messages only to answer you and to improve Nepbhugol, and we do not sell or share them.</p>
       <h2>Bot protection</h2>

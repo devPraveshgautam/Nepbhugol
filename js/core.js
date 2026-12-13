@@ -1,3 +1,4 @@
+/* © 2026 Pravesh Gautam. All rights reserved. See LICENSE. */
 /* Nepbhugol core: helpers, local progress store, sound, router */
 (function () {
   'use strict';

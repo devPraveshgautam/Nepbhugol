@@ -1,3 +1,4 @@
+/* © 2026 Pravesh Gautam. All rights reserved. See LICENSE. */
 /* Nepbhugol engine: game setup screen, timed rounds, lives, scoring, results, scoreboard, badges */
 (function (NB) {
   'use strict';

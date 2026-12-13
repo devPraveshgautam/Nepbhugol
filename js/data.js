@@ -1,3 +1,4 @@
+/* © 2026 Pravesh Gautam. All rights reserved. See LICENSE. */
 /* Nepbhugol data: loading, flags, look-alike groups, distractor picking */
 (function (NB) {
   'use strict';

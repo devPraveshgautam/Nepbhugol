@@ -1,3 +1,4 @@
+/* © 2026 Pravesh Gautam. All rights reserved. See LICENSE. */
 /* Nepbhugol — one constant theme: Himalayan dusk (deep ink navy, crimson, snow white). */
 :root{
   --bg:#0A1222; --bg2:#0E182C; --panel:#131F38; --panel2:#1A2A4C; --line:#26385E; --line2:#34497A;
@@ -339,3 +340,10 @@ body.playing .stage{justify-content:safe center}
 @media(max-width:560px){.globebox{height:clamp(150px,32dvh,300px)}}
 @media(max-height:560px){.globebox{height:clamp(110px,30dvh,300px)}}
 .gbtn{position:absolute;right:10px;top:10px;z-index:3;background:rgba(19,31,56,.92);border:1px solid var(--line2);border-radius:9px;padding:5px 12px;font-weight:700;font-size:.85rem;cursor:pointer;color:var(--text)}.gbtn:hover{border-color:#4a65a2}
+
+/* cookie / ad consent notice (only when ads are switched on) */
+.consent{position:fixed;left:0;right:0;bottom:0;z-index:70;background:#0b1a38;border-top:1px solid var(--line2);box-shadow:0 -8px 30px rgba(2,6,16,.5);padding-bottom:env(safe-area-inset-bottom,0px)}
+.consent-in{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding-block:12px}
+.consent-in p{margin:0;flex:1 1 320px;font-size:.92rem;color:#cdd8ee}
+.consent-btns{display:flex;gap:8px;flex:none}
+body.playing .consent{display:none}

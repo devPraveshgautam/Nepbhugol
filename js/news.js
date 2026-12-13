@@ -1,3 +1,4 @@
+/* © 2026 Pravesh Gautam. All rights reserved. See LICENSE. */
 /* Nepbhugol geography news: headlines from the internet, cached on the device for 6 hours */
 (function (NB) {
   'use strict';

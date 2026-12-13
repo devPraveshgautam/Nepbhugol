@@ -1,3 +1,4 @@
+/* © 2026 Pravesh Gautam. All rights reserved. See LICENSE. */
 /* Nepbhugol games: ten game types + icons */
 (function (NB) {
   'use strict';
